@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/ishxzzz/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/ishxzzz/leetcode_submission/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/ishxzzz/leetcode_submission/tree/master/0169-majority-element) |
+| [0304-range-sum-query-2d-immutable](https://github.com/ishxzzz/leetcode_submission/tree/master/0304-range-sum-query-2d-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/ishxzzz/leetcode_submission/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/ishxzzz/leetcode_submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ishxzzz/leetcode_submission/tree/master/0706-design-hashmap) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/ishxzzz/leetcode_submission/tree/master/0304-range-sum-query-2d-immutable) |
 | [0705-design-hashset](https://github.com/ishxzzz/leetcode_submission/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ishxzzz/leetcode_submission/tree/master/0706-design-hashmap) |
 ## Hash Function
@@ -112,4 +114,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ishxzzz/leetcode_submission/tree/master/0347-top-k-frequent-elements) |
+## Matrix
+|  |
+| ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/ishxzzz/leetcode_submission/tree/master/0304-range-sum-query-2d-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/ishxzzz/leetcode_submission/tree/master/0304-range-sum-query-2d-immutable) |
 <!---LeetCode Topics End-->
