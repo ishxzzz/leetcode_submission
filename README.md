@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/ishxzzz/leetcode_submission/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/ishxzzz/leetcode_submission/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/ishxzzz/leetcode_submission/tree/master/0853-car-fleet) |
+| [0875-koko-eating-bananas](https://github.com/ishxzzz/leetcode_submission/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/ishxzzz/leetcode_submission/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/ishxzzz/leetcode_submission/tree/master/0912-sort-an-array) |
 ## Trie
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0374-guess-number-higher-or-lower](https://github.com/ishxzzz/leetcode_submission/tree/master/0374-guess-number-higher-or-lower) |
 | [0658-find-k-closest-elements](https://github.com/ishxzzz/leetcode_submission/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/ishxzzz/leetcode_submission/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/ishxzzz/leetcode_submission/tree/master/0875-koko-eating-bananas) |
 ## Math
 |  |
 | ------- |
