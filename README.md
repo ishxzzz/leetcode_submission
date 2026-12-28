@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/ishxzzz/leetcode_submission/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/ishxzzz/leetcode_submission/tree/master/0912-sort-an-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ishxzzz/leetcode_submission/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1095-find-in-mountain-array](https://github.com/ishxzzz/leetcode_submission/tree/master/1095-find-in-mountain-array) |
 ## Trie
 |  |
 | ------- |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/ishxzzz/leetcode_submission/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/ishxzzz/leetcode_submission/tree/master/0981-time-based-key-value-store) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ishxzzz/leetcode_submission/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1095-find-in-mountain-array](https://github.com/ishxzzz/leetcode_submission/tree/master/1095-find-in-mountain-array) |
 ## Math
 |  |
 | ------- |
@@ -347,8 +349,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/ishxzzz/leetcode_submission/tree/master/0374-guess-number-higher-or-lower) |
+| [1095-find-in-mountain-array](https://github.com/ishxzzz/leetcode_submission/tree/master/1095-find-in-mountain-array) |
 ## Newton's Method
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ishxzzz/leetcode_submission/tree/master/0069-sqrtx) |
+## Ternary Search
+|  |
+| ------- |
+| [1095-find-in-mountain-array](https://github.com/ishxzzz/leetcode_submission/tree/master/1095-find-in-mountain-array) |
 <!---LeetCode Topics End-->
